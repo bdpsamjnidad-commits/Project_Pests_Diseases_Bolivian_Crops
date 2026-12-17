@@ -19,7 +19,7 @@ concurrency:
 
 jobs:
   pronostico:
-    if: github.repository == 'cbarriosperez/Project_Pests_Diseases_Bolivian_Crops'
+    if: github.repository == 'bdpsamjnidad-commits/Project_Pests_Diseases_Bolivian_Crops'
     runs-on: ubuntu-latest
     timeout-minutes: 120
 
@@ -80,7 +80,7 @@ jobs:
   # calcula la web en el navegador a partir de este pronóstico (no se guardan en el repositorio).
   comunidades:
     needs: pronostico
-    if: always() && github.repository == 'cbarriosperez/Project_Pests_Diseases_Bolivian_Crops'
+    if: always() && github.repository == 'bdpsamjnidad-commits/Project_Pests_Diseases_Bolivian_Crops'
     runs-on: ubuntu-latest
     timeout-minutes: 240
 
